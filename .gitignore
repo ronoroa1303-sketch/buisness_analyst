@@ -1,0 +1,32 @@
+# Environment Variables
+.env
+.env.*
+
+# Python Virtual Environments
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Large Data & Databases
+data/faiss_index/
+data/business_data.db
+
+# Node modules (if any frontend dependencies get added later)
+node_modules/
+
+# OS Specific
+.DS_Store
+
+# Logs
+*.log
+
+# Pytest
+.pytest_cache/
